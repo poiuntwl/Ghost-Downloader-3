@@ -373,6 +373,8 @@
     <string name="notification_seeding">%1$d 个任务做种中</string>
     <string name="settings_section_local_service">本机服务</string>
     <string name="settings_background_running">后台运行</string>
+    <string name="settings_start_on_boot">开机启动</string>
+    <string name="settings_start_on_boot_desc">开机或应用更新后在后台恢复本机服务和未完成的任务</string>
     <string name="settings_exclude_from_recents">从最近任务中隐藏</string>
     <string name="settings_exclude_from_recents_desc">防止误滑清理，开启后可从桌面图标或通知栏返回</string>
     <string name="settings_background_app_details">系统应用后台设置</string>

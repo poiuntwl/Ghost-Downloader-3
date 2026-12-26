@@ -22,6 +22,8 @@ import androidx.compose.ui.res.stringResource
 import androidx.lifecycle.Lifecycle
 import androidx.lifecycle.compose.LifecycleEventEffect
 import com.xychr.ghostdownloader.R
+import com.xychr.ghostdownloader.service.isStartOnBootEnabled
+import com.xychr.ghostdownloader.service.setStartOnBoot
 import com.xychr.ghostdownloader.ui.platform.canInstallPackages
 import com.xychr.ghostdownloader.ui.platform.canRequestNotifications
 import com.xychr.ghostdownloader.ui.platform.hasNotificationAccess
@@ -112,7 +114,17 @@ fun PermissionRows() {
 @Composable
 fun BackgroundRows() {
     val context = LocalContext.current
+    var isStartOnBoot by remember { mutableStateOf(isStartOnBootEnabled(context)) }
     var isExcluded by remember { mutableStateOf(loadExcludedFromRecents(context)) }
+    SwitchSettingRow(
+        title = stringResource(R.string.settings_start_on_boot),
+        subtitle = stringResource(R.string.settings_start_on_boot_desc),
+        checked = isStartOnBoot,
+        onCheckedChange = {
+            isStartOnBoot = it
+            setStartOnBoot(context, it)
+        },
+    )
     SwitchSettingRow(
         title = stringResource(R.string.settings_exclude_from_recents),
         subtitle = stringResource(R.string.settings_exclude_from_recents_desc),

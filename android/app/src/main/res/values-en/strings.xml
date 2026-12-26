@@ -355,6 +355,8 @@
     <string name="notification_seeding">Seeding %1$d tasks</string>
     <string name="settings_section_local_service">Local service</string>
     <string name="settings_background_running">Background running</string>
+    <string name="settings_start_on_boot">Start on boot</string>
+    <string name="settings_start_on_boot_desc">Restore local services and unfinished tasks in the background after a restart or app update</string>
     <string name="settings_exclude_from_recents">Hide from recents</string>
     <string name="settings_exclude_from_recents_desc">Prevent accidental swipe-to-clear; when enabled, you can return via the home screen icon or notification shade</string>
     <string name="settings_background_app_details">System app background settings</string>

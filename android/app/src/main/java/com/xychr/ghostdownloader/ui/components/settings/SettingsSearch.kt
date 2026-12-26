@@ -87,6 +87,7 @@ val settingsIndex: List<SearchableItem> by lazy { buildList {
             R.string.settings_notifications to null,
             R.string.settings_battery_unrestricted to R.string.settings_battery_unrestricted_desc,
             R.string.settings_install_packages to R.string.settings_install_packages_desc,
+            R.string.settings_start_on_boot to R.string.settings_start_on_boot_desc,
             R.string.settings_exclude_from_recents to R.string.settings_exclude_from_recents_desc,
             R.string.settings_background_app_details to R.string.settings_background_app_details_desc,
             R.string.settings_background_guide to R.string.settings_background_guide_desc,
