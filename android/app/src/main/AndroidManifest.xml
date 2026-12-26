@@ -72,6 +72,14 @@
                 <data android:mimeType="*/*" />
             </intent-filter>
 
+            <!-- 浏览器按无 MIME 的 http 链接查询外部下载器；不声明 BROWSABLE，避免成为默认浏览器候选 -->
+            <intent-filter>
+                <action android:name="android.intent.action.VIEW" />
+                <category android:name="android.intent.category.DEFAULT" />
+                <data android:scheme="http" />
+                <data android:scheme="https" />
+            </intent-filter>
+
             <intent-filter>
                 <action android:name="android.intent.action.VIEW" />
                 <category android:name="android.intent.category.DEFAULT" />
